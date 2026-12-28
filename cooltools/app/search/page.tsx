@@ -131,7 +131,7 @@ export default function SearchPage() {
                   >
                     <option value="">Any</option>
                     <option value="small">{"< 6.0\""}</option>
-                    <option value="medium">6.0" - 6.5"</option>
+                    <option value="medium">6.0&quot; - 6.5&quot;</option>
                     <option value="large">{"6.5\" - 7.0\""}</option>
                     <option value="xlarge">{"> 7.0\""}</option>
                   </select>
