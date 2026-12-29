@@ -177,6 +177,7 @@ export async function getPhoneDetails(slug: string, retries = 2): Promise<PhoneS
       }
       await new Promise(resolve => setTimeout(resolve, 1000 * (attempt + 1)));
     }
+    }
     return null;
   })();
 
